@@ -1,0 +1,55 @@
+[gd_scene load_steps=12 format=3 uid="uid://c3pizza_main_001"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/hall.gd" id="2_hall"]
+[ext_resource type="Script" path="res://scripts/kitchen.gd" id="3_kitchen"]
+[ext_resource type="Script" path="res://scripts/customer.gd" id="4_customer"]
+[ext_resource type="Script" path="res://scripts/ui/news_broadcast.gd" id="5_news"]
+[ext_resource type="Script" path="res://scripts/ui/day_report.gd" id="6_report"]
+[ext_resource type="Script" path="res://scripts/ui/shop.gd" id="7_shop"]
+[ext_resource type="Script" path="res://scripts/ui/tutorial_overlay.gd" id="8_tutorial"]
+[ext_resource type="Script" path="res://scripts/ui/title_screen.gd" id="9_title"]
+[ext_resource type="Script" path="res://scripts/ui/story_cutscene.gd" id="10_story"]
+[ext_resource type="Script" path="res://scripts/ui/day_transition.gd" id="11_transition"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="Hall" type="Node2D" parent="."]
+script = ExtResource("2_hall")
+
+[node name="Customer" type="Node2D" parent="Hall"]
+position = Vector2(250, 490)
+script = ExtResource("4_customer")
+
+[node name="Kitchen" type="Node2D" parent="."]
+position = Vector2(1280, 0)
+script = ExtResource("3_kitchen")
+
+[node name="NewsBroadcast" type="CanvasLayer" parent="."]
+layer = 22
+script = ExtResource("5_news")
+
+[node name="DayReport" type="CanvasLayer" parent="."]
+layer = 21
+script = ExtResource("6_report")
+
+[node name="Shop" type="CanvasLayer" parent="."]
+layer = 25
+script = ExtResource("7_shop")
+
+[node name="TutorialOverlay" type="CanvasLayer" parent="."]
+layer = 28
+script = ExtResource("8_tutorial")
+
+[node name="TitleScreen" type="CanvasLayer" parent="."]
+layer = 30
+script = ExtResource("9_title")
+
+[node name="StoryCutscene" type="CanvasLayer" parent="."]
+layer = 31
+script = ExtResource("10_story")
+
+[node name="DayTransition" type="CanvasLayer" parent="."]
+layer = 32
+script = ExtResource("11_transition")
